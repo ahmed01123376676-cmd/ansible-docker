@@ -1,0 +1,8 @@
+---
+docker_package: docker.io
+docker_service: docker
+docker_image_name: ahmed012s/myweb
+docker_image_tag: v1
+container_name: web
+container_ports:
+  - "8080:80"

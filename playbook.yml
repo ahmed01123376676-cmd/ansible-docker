@@ -1,0 +1,8 @@
+---
+- name: Deploy Docker Web Container
+  hosts: docker_hosts
+  become: true
+
+  roles:
+    - docker_web
+
